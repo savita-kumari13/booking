@@ -1,0 +1,21 @@
+{
+  "name": "voice-booking-mvp-backend",
+  "version": "0.1.0",
+  "description": "Twilio + Google Calendar voice booking MVP backend",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/routes/twilioWebhook.js && node --check src/routes/twilioRealtime.js && node --check src/routes/googleAuth.js && node --check src/services/calendar/googleCalendarClient.js && node --check src/services/scheduler/availabilityService.js && node --check src/services/scheduler/bookingService.js && node --check src/services/ai/bookingNlu.js && node --check src/services/ai/realtimeToolbox.js && node --check src/services/ai/realtimeBridge.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1",
+    "openai": "^4.56.0",
+    "twilio": "^5.2.2",
+    "ws": "^8.18.0"
+  }
+}
